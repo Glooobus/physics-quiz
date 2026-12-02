@@ -1,0 +1,96 @@
+// ============================================================
+// ВОПРОСЫ ДЛЯ КВИЗА ПО ФИЗИКЕ (79 шт.)
+// Формат: q — текст вопроса, o — варианты, c — индексы правильных
+// ============================================================
+
+const QUESTIONS = [
+  // ================= ОДИН ПРАВИЛЬНЫЙ (1–39) =================
+  {q:"What is the ideal gas law equation?", c:[0], o:["PV = nRT","PV = RT","PV = nRT²","P + V = nRT"]},
+  {q:"Which of the following gases behaves closest to an ideal gas at room temperature?", c:[0], o:["Helium","Water vapour","Carbon dioxide","Ammonia"]},
+  {q:"In the kinetic theory of gases, the average kinetic energy of a gas molecule is proportional to:", c:[0], o:["Absolute temperature","Pressure","Volume","Number of molecules"]},
+  {q:"What is the relationship between heat and work in the first law of thermodynamics?", c:[0], o:["ΔU = Q − W","ΔU = Q + W","Q = U − W","ΔU = Q × W"]},
+  {q:"What happens to the speed of molecules when the temperature increases?", c:[0], o:["The speed increases","The speed decreases","The speed stays the same","All molecules stop moving"]},
+  {q:"At what temperature on the Celsius scale does the thermal motion of molecules cease?", c:[0], o:["−273.15 °C","0 °C","−100 °C","100 °C"]},
+  {q:"What is the cause of Brownian motion?", c:[0], o:["Random molecular collisions","External gravity acting on particles","Electric current in the fluid","Magnetic field of the container"]},
+  {q:"What happens to the volume of a gas when you heat it at constant pressure?", c:[0], o:["The volume increases","The volume decreases","The volume stays the same","The volume becomes zero"]},
+  {q:"Which of the following substances will likely have the highest specific heat capacity?", c:[0], o:["Water","Copper","Iron","Sand"]},
+  {q:"Which of the following equations represents the relationship between heat and temperature change in a substance?", c:[0], o:["Q = mcΔT","Q = mc/T","Q = mΔT","Q = cΔT/m"]},
+  {q:"What happens to water at 100°C under normal atmospheric pressure?", c:[0], o:["It boils","It freezes","It begins to condense","It remains a liquid at any pressure"]},
+  {q:"Which of the following gases is considered to be an ideal gas under most conditions?", c:[0], o:["Helium","Water vapour","Sulphur hexafluoride","Ammonia"]},
+  {q:"Which quantity does the ideal gas law assume is constant in a closed system?", c:[0], o:["Number of moles","Temperature","Pressure","Volume"]},
+  {q:"The molar heat capacity of an ideal gas depends on:", c:[0], o:["Degrees of freedom","Volume of the container","Pressure of the gas","Density of the gas"]},
+  {q:"In an adiabatic process, the change in internal energy is equal to:", c:[0], o:["Negative work done by the gas","Zero","The heat supplied to the gas","The work done by the gas"]},
+  {q:"What is the characteristic of an isochoric process?", c:[0], o:["Constant volume","Constant pressure","Constant temperature","No heat exchange"]},
+  {q:"Which of the following quantities are conserved in an isolated system during an adiabatic process?", c:[0], o:["Total energy","Temperature","Pressure","Volume"]},
+  {q:"In the equation Q = mcΔT, what does the constant c represent?", c:[0], o:["Specific heat capacity","Coefficient of thermal expansion","Speed of light","Compressibility"]},
+  {q:"Which of the following is true about an ideal gas in an isothermal process?", c:[0], o:["Temperature remains constant","Pressure remains constant","Volume remains constant","Internal energy changes"]},
+  {q:"In the first law of thermodynamics, what does the symbol ΔU represent?", c:[0], o:["Change in internal energy","Total work done","Heat capacity","Temperature difference"]},
+  {q:"What is the Boltzmann constant (k) value?", c:[0], o:["1.38 × 10⁻²³ J/K","1.38 × 10⁻³⁴ J/K","6.02 × 10²³ J/K","9.8 × 10⁻¹¹ J/K"]},
+  {q:"What is the SI unit of entropy?", c:[0], o:["Joule per kelvin (J/K)","Joule (J)","Watt (W)","Kelvin (K)"]},
+  {q:"Which state of matter has the weakest intermolecular forces?", c:[0], o:["Gas","Solid","Liquid","All states are equal"]},
+  {q:"What is the unit of temperature in the SI system?", c:[0], o:["Kelvin (K)","Celsius (°C)","Fahrenheit (°F)","Joule (J)"]},
+  {q:"Which state of matter has the strongest intermolecular forces?", c:[0], o:["Solid","Gas","Liquid","All states are equal"]},
+  {q:"Which quantity increases when gas is heated?", c:[0], o:["Molecular kinetic energy","Molecular mass","Number of molecules","Molecular diameter"]},
+  {q:"Which gas law describes the relationship between pressure and volume at constant temperature?", c:[0], o:["Boyle's law","Charles's law","Gay-Lussac's law","Dalton's law"]},
+  {q:"What temperature on the Kelvin absolute scale corresponds to 69°C?", c:[0], o:["342 K","69 K","204 K","412 K"]},
+  // ВАРИАНТЫ В ИСХОДНОМ ФАЙЛЕ БЫЛИ ПОТЕРЯНЫ — ДОДУМАН
+  {q:"Which of the following is NOT a thermodynamic process?", c:[0], o:["Isothermal process","Isobaric process","Adiabatic process","Diffusion of perfume in air"]},
+  {q:"Which parameter remains constant in an isochoric process?", c:[0], o:["Volume","Pressure","Temperature","Entropy"]},
+  {q:"According to the ideal gas law, which of the following is constant for a given sample of gas?", c:[0], o:["Number of moles (n)","Temperature (T)","Pressure (P)","Volume (V)"]},
+  {q:"What physical quantity has the same units as the product of pressure and volume (PV)?", c:[0], o:["Energy (J)","Power (W)","Force (N)","Momentum (kg·m/s)"]},
+  {q:"Which thermodynamic process occurs at constant pressure?", c:[0], o:["Isobaric process","Isochoric process","Isothermal process","Adiabatic process"]},
+  {q:"What is the primary mechanism of heat transfer in fluids?", c:[0], o:["Convection","Conduction","Radiation","Reflection"]},
+  {q:"Which law states that the volume of a gas is inversely proportional to its pressure at constant temperature?", c:[0], o:["Boyle's law","Charles's law","Avogadro's law","Gay-Lussac's law"]},
+  {q:"In a PV diagram, which type of process is represented by a vertical line?", c:[0], o:["Isochoric process","Isobaric process","Isothermal process","Adiabatic process"]},
+  {q:"During an isothermal process of an ideal gas, what remains constant?", c:[0], o:["Temperature","Pressure","Volume","Work"]},
+  {q:"What happens to the pressure of a gas if the volume is halved at constant temperature?", c:[0], o:["Pressure doubles","Pressure is halved","Pressure stays the same","Pressure becomes four times larger"]},
+  {q:"Which law explains the relationship between pressure and temperature at constant volume?", c:[0], o:["Gay-Lussac's law","Boyle's law","Charles's law","Hooke's law"]},
+
+  // ================= ДВА ПРАВИЛЬНЫХ (40–59) =================
+  {q:"Which of the following describes temperature?", c:[0,1], o:["A measure of the average kinetic energy of particles.","Increases when particles move faster.","A measure of the total internal energy of a body.","Depends on the amount of substance"]},
+  // ВНИМАНИЕ: в исходном списке было 4 правильных утверждения, а раздел «два».
+  // Оставил все 4 как правильные — сверься с ключом ответов!
+  {q:"Which of the following are properties of an isothermal process?", c:[0,1,2,3], o:["The temperature remains constant.","The pressure and volume are inversely proportional.","The heat added equals the work done.","The internal energy remains constant."]},
+  {q:"Which of the following describe density?", c:[0,1], o:["Mass per unit volume.","Different substances have different densities.","Density is the same for all substances.","Density is measured in kilograms (kg)"]},
+  {q:"Which of the following factors increase gas diffusion?", c:[0,1], o:["Higher temperature.","Lower density of the medium.","Lower temperature.","Higher density of the medium"]},
+  // ВНИМАНИЕ: в исходном списке было 3 ответа, а раздел «два».
+  // Оставил «heating» и «compressing» — сверься с ключом!
+  {q:"Which of the following are examples of internal energy changes?", c:[0,1], o:["Heating a metal rod.","Compressing a gas.","Changing the shape of an object.","Moving an object at constant speed on a smooth table"]},
+  {q:"Which statements describe the ideal gas model?", c:[0,1], o:["Molecules do not interact with each other.","Molecules have negligible volume.","Molecules are fixed in place.","Molecules always move at the same speed"]},
+  {q:"Which of the following statements describe molecules?", c:[0,1], o:["Molecules consist of two or more atoms.","Molecules are in constant motion.","Molecules exist only in solids.","All molecules are made of the same atoms"]},
+  {q:"Which factors affect the speed of diffusion?", c:[0,1], o:["Temperature of the substance.","Type (nature) of particles.","The colour of the container.","The shape of the room"]},
+  {q:"Which statements describe Brownian motion?", c:[0,1], o:["Random motion of small particles in a fluid.","Caused by collisions with molecules of the medium.","Ordered motion of large particles.","Occurs only in solids"]},
+  {q:"Which of the following increase gas pressure in a container?", c:[0,1], o:["Increasing temperature.","Decreasing volume.","Increasing volume.","Decreasing temperature."]},
+  {q:"Which two factors determine the average kinetic energy of gas molecules?", c:[0,1], o:["Absolute temperature of the gas.","Independent of the nature of the gas particles.","Molar mass of the gas.","Volume of the container"]},
+  {q:"Which statements describe solids?", c:[0,1], o:["Particles are closely packed.","Particles vibrate around fixed positions.","Have a definite volume but no definite shape.","Particles move freely through the container"]},
+  {q:"Which characteristics describe liquids?", c:[0,1], o:["Have definite volume.","Take the shape of the container.","Have a definite shape and volume.","Particles are far apart"]},
+  {q:"Which statements apply to gases?", c:[0,1], o:["No definite shape.","No definite volume.","Particles vibrate in fixed positions.","Have a definite shape and volume"]},
+  {q:"Which factors influence the boiling point of a liquid?", c:[0,1], o:["External pressure.","Nature of the liquid.","Colour of the liquid.","Shape of the container"]},
+  {q:"Which of the following are examples of diffusion?", c:[0,1], o:["Smell of perfume spreading in a room.","Ink spreading in water.","A ball rolling down a slope.","Water falling from a tap"]},
+  {q:"Which factors increase evaporation rate?", c:[0,1], o:["Higher temperature.","Larger surface area.","Lower temperature.","Smaller surface area."]},
+  {q:"Which two factors are involved in the calculation of work in an isobaric process?", c:[0,1], o:["Pressure.","Volume change.","Temperature change.","Density of the gas."]},
+  {q:"Which two statements correctly describe the First Law of Thermodynamics?", c:[0,1], o:["Energy cannot be created or destroyed, only converted from one form to another.","The change in internal energy equals heat added to the system minus work done by the system.","Heat is energy stored inside a body.","The internal energy of an isolated system always decreases."]},
+  {q:"Which two conditions define an ideal gas?", c:[0,1], o:["Negligible molecular volume.","No intermolecular forces.","Molecules always attract each other.","Molecules are always at rest."]},
+
+  // ================= ТРИ ПРАВИЛЬНЫХ (60–79) =================
+  {q:"Which statements describe molecules?", c:[0,1,2], o:["Molecules are always in motion.","Molecules have mass.","Molecules consist of atoms.","Molecules are found only in gases."]},
+  {q:"Which statements describe solids?", c:[0,1,2], o:["Particles are tightly packed.","Particles vibrate in fixed positions.","Solids have definite shape and volume.","Particles move freely through the container."]},
+  {q:"Which statements describe liquids?", c:[0,1,2], o:["Liquids have a definite volume.","Liquids take the shape of the container.","Particles slide past each other.","Particles are held in fixed positions."]},
+  {q:"Which statements describe gases?", c:[0,1,2], o:["Gases have no definite shape.","Particles move freely and quickly.","Gases fill the entire container.","Gases have a definite volume."]},
+  {q:"Which factors increase evaporation?", c:[0,1,2], o:["Higher temperature.","Larger surface area.","Lower humidity.","Lower temperature."]},
+  {q:"Which statements describe how particles move?", c:[0,1,2], o:["Particles move constantly.","Particles move faster when heated.","Particles collide with each other.","Particles stop moving at room temperature."]},
+  {q:"Which describe the three common states of matter?", c:[0,1,2], o:["Solids have fixed shape.","Liquids flow and take container shape.","Gases spread and fill the whole container.","Gases have a definite shape and volume."]},
+  {q:"What happens when a substance is heated?", c:[0,1,2], o:["Particles move faster.","Temperature increases.","Distance between particles may increase.","Particles themselves become larger."]},
+  {q:"Which statements describe temperature?", c:[0,1,2], o:["Temperature shows how hot or cold something is.","Temperature relates to particle motion.","Higher temperature means faster particles.","Temperature is the total mass of the particles."]},
+  {q:"Which statements are true about forces between particles?", c:[0,1,2], o:["Particles attract each other.","Forces are strongest in solids.","Forces are weakest in gases.","Forces are strongest in gases."]},
+  {q:"Which examples show diffusion?", c:[0,1,2], o:["Smell spreading in a room.","Ink spreading in water.","Smoke spreading in air.","Water falling from a tap."]},
+  {q:"Which conditions increase evaporation?", c:[0,1,2], o:["Warm temperature.","Wind blowing.","Large surface area.","Still, humid air."]},
+  {q:"Which statements describe how particles are arranged in different substances?", c:[0,1,2], o:["In solids, particles are very close.","In liquids, particles are close but can move.","In gases, particles are far apart.","In gases, particles are touching each other."]},
+  {q:"Which statements describe molecular motion?", c:[0,1,2], o:["Molecules are always moving.","Higher temperature increases molecular motion.","Molecules move randomly.","Molecules move only in straight lines."]},
+  {q:"Which statements describe intermolecular forces?", c:[0,1,2], o:["Forces are strongest in solids.","Forces are weaker in liquids than in solids.","Forces are very weak in gases.","Forces are absent in solids."]},
+  {q:"Which statements describe diffusion?", c:[0,1,2], o:["Particles spread from high concentration to low concentration.","Diffusion happens faster at higher temperature.","Diffusion occurs in gases and liquids.","Diffusion occurs only in solids."]},
+  {q:"Which statements describe the effect of temperature on particles?", c:[0,1,2], o:["Higher temperature means faster particles.","Heating increases the distance between particles.","Cooling slows particle motion.","Cooling makes particles move faster."]},
+  {q:"Which statements describe Brownian motion?", c:[0,1,2], o:["Random motion of tiny particles in liquids or gases.","Caused by collisions with molecules.","Becomes faster at higher temperatures.","Only observed in solids."]},
+  {q:"Which statements describe how heat affects particles?", c:[0,1,2], o:["Heat increases particle speed.","Heat increases particle energy.","Heat can increase the distance between particles.","Heat decreases particle energy."]},
+  {q:"Which conditions increase the speed of gas molecules?", c:[0,1,2], o:["Higher temperature.","Stronger heating.","Adding energy to the system.","Increasing the amount of gas in the container."]}
+];
